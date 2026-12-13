@@ -1,4 +1,4 @@
-dataset,initial_n,no_consent,ineligible_age,withdrawn,ineligible_founder,participants_ptp_empty_ge_6,participants_ptp_run_ge_5,participants_ptp_flagged,total_excluded,final_n
+dataset,initial_n,no_consent,ineligible_age,withdrawn,ineligible_founder,ptp_6_or_more_missing,ptp_longest_run_5_or_more,ptp_flagged,total_excluded,final_n
 45849-s1-gp-pr.csv,128,0,0,6,0,6,6,6,6,122
 45849-s2-gp-pc.csv,141,35,0,64,0,64,64,64,64,77
 45849-s2-gp-pr.csv,75,0,0,0,0,0,0,0,0,75
