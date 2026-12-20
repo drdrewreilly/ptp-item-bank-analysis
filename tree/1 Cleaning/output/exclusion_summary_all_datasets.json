@@ -1,52 +1,114 @@
-{
-    "45849-s2-sf.csv": {
-        "dataset": "45849-s2-sf.csv",
-        "total_participants": 439,
-        "no_consent": 250,
-        "age": {
-            "age_17_or_younger": 5,
-            "missing_or_invalid_age": 250,
-            "total_age_ineligible": 255
-        },
-        "founder": {
-            "missing_founder_response": 263,
-            "founder_response_not_equal_to_1": 16
-        },
-        "ptp_missingness": {
-            "participants_meeting_criterion": 355
-        },
-        "attention_checks": {
-            "participants_failing": 0,
-            "total_failed_checks": 0
-        },
-        "removal": {
-            "participants_flagged_for_removal": 355,
-            "participants_retained": 84
-        }
+[
+    {
+        "Dataset": "45849-s1-gp-pr.csv",
+        "Total participants": 128,
+        "No consent": 0,
+        "Ineligible age": 0,
+        "Missing Founder response": 0,
+        "Ineligible founder": 0,
+        "PtP missingness criterion": 6,
+        "Total withdrawn criterion flags": 6,
+        "Failed AC checks (total flags)": 0,
+        "Participants with any AC failure": 0,
+        "Participants flagged for removal": 6,
+        "Participants retained": 122,
+        "AC1 answer counts": "{('Strongly disagree', '1.0'): 123}",
+        "AC1 minority answers": "[]",
+        "AC2 answer counts": "{('Always', '5.0'): 122}",
+        "AC2 minority answers": "[]",
+        "AC3 answer counts": "{('Sometimes', '3.0'): 122}",
+        "AC3 minority answers": "[]"
     },
-    "45849-s3-sf.csv": {
-        "dataset": "45849-s3-sf.csv",
-        "total_participants": 713,
-        "no_consent": 414,
-        "age": {
-            "age_17_or_younger": 8,
-            "missing_or_invalid_age": 414,
-            "total_age_ineligible": 422
-        },
-        "founder": {
-            "missing_founder_response": 438,
-            "founder_response_not_equal_to_1": 27
-        },
-        "ptp_missingness": {
-            "participants_meeting_criterion": 579
-        },
-        "attention_checks": {
-            "participants_failing": 0,
-            "total_failed_checks": 0
-        },
-        "removal": {
-            "participants_flagged_for_removal": 579,
-            "participants_retained": 134
-        }
+    {
+        "Dataset": "45849-s2-gp-pc.csv",
+        "Total participants": 141,
+        "No consent": 35,
+        "Ineligible age": 35,
+        "Missing Founder response": 0,
+        "Ineligible founder": 0,
+        "PtP missingness criterion": 64,
+        "Total withdrawn criterion flags": 64,
+        "Failed AC checks (total flags)": 0,
+        "Participants with any AC failure": 0,
+        "Participants flagged for removal": 64,
+        "Participants retained": 77
+    },
+    {
+        "Dataset": "45849-s2-gp-pr.csv",
+        "Total participants": 75,
+        "No consent": 0,
+        "Ineligible age": 0,
+        "Missing Founder response": 0,
+        "Ineligible founder": 0,
+        "PtP missingness criterion": 0,
+        "Total withdrawn criterion flags": 0,
+        "Failed AC checks (total flags)": 0,
+        "Participants with any AC failure": 0,
+        "Participants flagged for removal": 0,
+        "Participants retained": 75,
+        "AC 1 answer counts": "{('Strongly disagree', '1'): 75}",
+        "AC 1 minority answers": "[]",
+        "AC 2 answer counts": "{('Always or nearly always', '7'): 75}",
+        "AC 2 minority answers": "[]"
+    },
+    {
+        "Dataset": "45849-s2-sf.csv",
+        "Total participants": 439,
+        "No consent": 250,
+        "Ineligible age": 255,
+        "Missing Founder response": 263,
+        "Ineligible founder": 16,
+        "PtP missingness criterion": 355,
+        "Total withdrawn criterion flags": 618,
+        "Failed AC checks (total flags)": 0,
+        "Participants with any AC failure": 0,
+        "Participants flagged for removal": 355,
+        "Participants retained": 84
+    },
+    {
+        "Dataset": "45849-s3-gp-pc.csv",
+        "Total participants": 114,
+        "No consent": 19,
+        "Ineligible age": 19,
+        "Missing Founder response": 0,
+        "Ineligible founder": 0,
+        "PtP missingness criterion": 41,
+        "Total withdrawn criterion flags": 41,
+        "Failed AC checks (total flags)": 0,
+        "Participants with any AC failure": 0,
+        "Participants flagged for removal": 41,
+        "Participants retained": 73
+    },
+    {
+        "Dataset": "45849-s3-gp-pr.csv",
+        "Total participants": 78,
+        "No consent": 0,
+        "Ineligible age": 0,
+        "Missing Founder response": 0,
+        "Ineligible founder": 0,
+        "PtP missingness criterion": 2,
+        "Total withdrawn criterion flags": 2,
+        "Failed AC checks (total flags)": 0,
+        "Participants with any AC failure": 0,
+        "Participants flagged for removal": 2,
+        "Participants retained": 76,
+        "AC1 answer counts": "{('Rarely', '2.0'): 76}",
+        "AC1 minority answers": "[]",
+        "AC2 answer counts": "{('Strongly agree', '5.0'): 76}",
+        "AC2 minority answers": "[]"
+    },
+    {
+        "Dataset": "45849-s3-sf.csv",
+        "Total participants": 713,
+        "No consent": 414,
+        "Ineligible age": 422,
+        "Missing Founder response": 438,
+        "Ineligible founder": 27,
+        "PtP missingness criterion": 579,
+        "Total withdrawn criterion flags": 1017,
+        "Failed AC checks (total flags)": 0,
+        "Participants with any AC failure": 0,
+        "Participants flagged for removal": 579,
+        "Participants retained": 134
     }
-}
+]

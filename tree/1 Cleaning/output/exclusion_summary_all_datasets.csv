@@ -1,0 +1,8 @@
+Dataset,Total participants,No consent,Ineligible age,Missing Founder response,Ineligible founder,PtP missingness criterion,Total withdrawn criterion flags,Failed AC checks (total flags),Participants with any AC failure,Participants flagged for removal,Participants retained,AC1 answer counts,AC1 minority answers,AC2 answer counts,AC2 minority answers,AC3 answer counts,AC3 minority answers,AC 1 answer counts,AC 1 minority answers,AC 2 answer counts,AC 2 minority answers
+45849-s1-gp-pr.csv,128,0,0,0,0,6,6,0,0,6,122,"{('Strongly disagree', '1.0'): 123}",[],"{('Always', '5.0'): 122}",[],"{('Sometimes', '3.0'): 122}",[],,,,
+45849-s2-gp-pc.csv,141,35,35,0,0,64,64,0,0,64,77,,,,,,,,,,
+45849-s2-gp-pr.csv,75,0,0,0,0,0,0,0,0,0,75,,,,,,,"{('Strongly disagree', '1'): 75}",[],"{('Always or nearly always', '7'): 75}",[]
+45849-s2-sf.csv,439,250,255,263,16,355,618,0,0,355,84,,,,,,,,,,
+45849-s3-gp-pc.csv,114,19,19,0,0,41,41,0,0,41,73,,,,,,,,,,
+45849-s3-gp-pr.csv,78,0,0,0,0,2,2,0,0,2,76,"{('Rarely', '2.0'): 76}",[],"{('Strongly agree', '5.0'): 76}",[],,,,,,
+45849-s3-sf.csv,713,414,422,438,27,579,1017,0,0,579,134,,,,,,,,,,
