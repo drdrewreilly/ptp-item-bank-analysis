@@ -1,8 +1,0 @@
-dataset,initial_n,no_consent,ineligible_age,withdrawn,ineligible_founder,participants_ptp_empty_ge_6,participants_ptp_run_ge_5,participants_ptp_flagged,total_excluded,final_n
-45849-s1-gp-pr.csv,128,0,0,6,0,6,6,6,6,122
-45849-s2-gp-pc.csv,141,35,0,64,0,64,64,64,64,77
-45849-s2-gp-pr.csv,75,0,0,0,0,0,0,0,0,75
-45849-s2-sf.csv,439,250,5,355,16,355,355,355,355,84
-45849-s3-gp-pc.csv,114,19,0,41,0,41,41,41,41,73
-45849-s3-gp-pr.csv,78,0,0,2,0,2,2,2,2,76
-45849-s3-sf.csv,713,414,8,579,27,580,579,579,579,134
