@@ -1,0 +1,52 @@
+{
+    "45849-s2-sf.csv": {
+        "dataset": "45849-s2-sf.csv",
+        "total_participants": 439,
+        "no_consent": 250,
+        "age": {
+            "age_17_or_younger": 5,
+            "missing_or_invalid_age": 250,
+            "total_age_ineligible": 255
+        },
+        "founder": {
+            "missing_founder_response": 263,
+            "founder_response_not_equal_to_1": 16
+        },
+        "ptp_missingness": {
+            "participants_meeting_criterion": 355
+        },
+        "attention_checks": {
+            "participants_failing": 0,
+            "total_failed_checks": 0
+        },
+        "removal": {
+            "participants_flagged_for_removal": 355,
+            "participants_retained": 84
+        }
+    },
+    "45849-s3-sf.csv": {
+        "dataset": "45849-s3-sf.csv",
+        "total_participants": 713,
+        "no_consent": 414,
+        "age": {
+            "age_17_or_younger": 8,
+            "missing_or_invalid_age": 414,
+            "total_age_ineligible": 422
+        },
+        "founder": {
+            "missing_founder_response": 438,
+            "founder_response_not_equal_to_1": 27
+        },
+        "ptp_missingness": {
+            "participants_meeting_criterion": 579
+        },
+        "attention_checks": {
+            "participants_failing": 0,
+            "total_failed_checks": 0
+        },
+        "removal": {
+            "participants_flagged_for_removal": 579,
+            "participants_retained": 134
+        }
+    }
+}
