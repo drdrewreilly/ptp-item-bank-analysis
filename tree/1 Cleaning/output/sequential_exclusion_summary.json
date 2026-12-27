@@ -1,0 +1,283 @@
+{
+  "datasets": {
+    "45849-s1-gp-pr.csv": {
+      "initial_participants": 128,
+      "stages": {
+        "No consent": {
+          "removed": 0,
+          "retained": 128
+        },
+        "Missing or invalid Age": {
+          "removed": 0,
+          "retained": 128
+        },
+        "Age 17 or younger": {
+          "removed": 0,
+          "retained": 128
+        },
+        "Missing Founder response": {
+          "removed": 0,
+          "retained": 128
+        },
+        "Founder response not equal to 1": {
+          "removed": 0,
+          "retained": 128
+        },
+        "PtP missingness criterion": {
+          "removed": 6,
+          "retained": 122
+        },
+        "Failed AC checks": {
+          "removed": 0,
+          "total_ac_flags_removed": 0,
+          "retained": 122
+        }
+      }
+    },
+    "45849-s2-gp-pc.csv": {
+      "initial_participants": 141,
+      "stages": {
+        "No consent": {
+          "removed": 35,
+          "retained": 106
+        },
+        "Missing or invalid Age": {
+          "removed": 0,
+          "retained": 106
+        },
+        "Age 17 or younger": {
+          "removed": 0,
+          "retained": 106
+        },
+        "Missing Founder response": {
+          "removed": 0,
+          "retained": 106
+        },
+        "Founder response not equal to 1": {
+          "removed": 0,
+          "retained": 106
+        },
+        "PtP missingness criterion": {
+          "removed": 29,
+          "retained": 77
+        },
+        "Failed AC checks": {
+          "removed": 0,
+          "total_ac_flags_removed": 0,
+          "retained": 77
+        }
+      }
+    },
+    "45849-s2-gp-pr.csv": {
+      "initial_participants": 75,
+      "stages": {
+        "No consent": {
+          "removed": 0,
+          "retained": 75
+        },
+        "Missing or invalid Age": {
+          "removed": 0,
+          "retained": 75
+        },
+        "Age 17 or younger": {
+          "removed": 0,
+          "retained": 75
+        },
+        "Missing Founder response": {
+          "removed": 0,
+          "retained": 75
+        },
+        "Founder response not equal to 1": {
+          "removed": 0,
+          "retained": 75
+        },
+        "PtP missingness criterion": {
+          "removed": 0,
+          "retained": 75
+        },
+        "Failed AC checks": {
+          "removed": 0,
+          "total_ac_flags_removed": 0,
+          "retained": 75
+        }
+      }
+    },
+    "45849-s2-sf.csv": {
+      "initial_participants": 439,
+      "stages": {
+        "No consent": {
+          "removed": 250,
+          "retained": 189
+        },
+        "Missing or invalid Age": {
+          "removed": 0,
+          "retained": 189
+        },
+        "Age 17 or younger": {
+          "removed": 5,
+          "retained": 184
+        },
+        "Missing Founder response": {
+          "removed": 8,
+          "retained": 176
+        },
+        "Founder response not equal to 1": {
+          "removed": 16,
+          "retained": 160
+        },
+        "PtP missingness criterion": {
+          "removed": 76,
+          "retained": 84
+        },
+        "Failed AC checks": {
+          "removed": 0,
+          "total_ac_flags_removed": 0,
+          "retained": 84
+        }
+      }
+    },
+    "45849-s3-gp-pc.csv": {
+      "initial_participants": 114,
+      "stages": {
+        "No consent": {
+          "removed": 19,
+          "retained": 95
+        },
+        "Missing or invalid Age": {
+          "removed": 0,
+          "retained": 95
+        },
+        "Age 17 or younger": {
+          "removed": 0,
+          "retained": 95
+        },
+        "Missing Founder response": {
+          "removed": 0,
+          "retained": 95
+        },
+        "Founder response not equal to 1": {
+          "removed": 0,
+          "retained": 95
+        },
+        "PtP missingness criterion": {
+          "removed": 22,
+          "retained": 73
+        },
+        "Failed AC checks": {
+          "removed": 0,
+          "total_ac_flags_removed": 0,
+          "retained": 73
+        }
+      }
+    },
+    "45849-s3-gp-pr.csv": {
+      "initial_participants": 78,
+      "stages": {
+        "No consent": {
+          "removed": 0,
+          "retained": 78
+        },
+        "Missing or invalid Age": {
+          "removed": 0,
+          "retained": 78
+        },
+        "Age 17 or younger": {
+          "removed": 0,
+          "retained": 78
+        },
+        "Missing Founder response": {
+          "removed": 0,
+          "retained": 78
+        },
+        "Founder response not equal to 1": {
+          "removed": 0,
+          "retained": 78
+        },
+        "PtP missingness criterion": {
+          "removed": 2,
+          "retained": 76
+        },
+        "Failed AC checks": {
+          "removed": 0,
+          "total_ac_flags_removed": 0,
+          "retained": 76
+        }
+      }
+    },
+    "45849-s3-sf.csv": {
+      "initial_participants": 713,
+      "stages": {
+        "No consent": {
+          "removed": 414,
+          "retained": 299
+        },
+        "Missing or invalid Age": {
+          "removed": 0,
+          "retained": 299
+        },
+        "Age 17 or younger": {
+          "removed": 8,
+          "retained": 291
+        },
+        "Missing Founder response": {
+          "removed": 16,
+          "retained": 275
+        },
+        "Founder response not equal to 1": {
+          "removed": 27,
+          "retained": 248
+        },
+        "PtP missingness criterion": {
+          "removed": 114,
+          "retained": 134
+        },
+        "Failed AC checks": {
+          "removed": 0,
+          "total_ac_flags_removed": 0,
+          "retained": 134
+        }
+      }
+    }
+  },
+  "stage_totals": {
+    "No consent": {
+      "removed": 718,
+      "total_ac_flags_removed": 0,
+      "retained": 970
+    },
+    "Missing or invalid Age": {
+      "removed": 0,
+      "total_ac_flags_removed": 0,
+      "retained": 970
+    },
+    "Age 17 or younger": {
+      "removed": 13,
+      "total_ac_flags_removed": 0,
+      "retained": 957
+    },
+    "Missing Founder response": {
+      "removed": 24,
+      "total_ac_flags_removed": 0,
+      "retained": 933
+    },
+    "Founder response not equal to 1": {
+      "removed": 43,
+      "total_ac_flags_removed": 0,
+      "retained": 890
+    },
+    "PtP missingness criterion": {
+      "removed": 249,
+      "total_ac_flags_removed": 0,
+      "retained": 641
+    },
+    "Failed AC checks": {
+      "removed": 0,
+      "total_ac_flags_removed": 0,
+      "retained": 641
+    }
+  },
+  "total_retained": 641,
+  "total_removed": 1047,
+  "total_participants": 1688,
+  "filtered_datasets_directory": "/Users/heonjikim/Documents/PtP/ptp-item-bank-analysis/tree/1 Cleaning/output"
+}

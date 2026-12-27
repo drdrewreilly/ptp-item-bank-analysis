@@ -7,17 +7,9 @@
         "Missing Founder response": 0,
         "Ineligible founder": 0,
         "PtP missingness criterion": 6,
-        "Total withdrawn criterion flags": 6,
-        "Failed AC checks (total flags)": 0,
         "Participants with any AC failure": 0,
         "Participants flagged for removal": 6,
-        "Participants retained": 122,
-        "AC1 answer counts": "{('Strongly disagree', '1.0'): 123}",
-        "AC1 minority answers": "[]",
-        "AC2 answer counts": "{('Always', '5.0'): 122}",
-        "AC2 minority answers": "[]",
-        "AC3 answer counts": "{('Sometimes', '3.0'): 122}",
-        "AC3 minority answers": "[]"
+        "Participants retained": 122
     },
     {
         "Dataset": "45849-s2-gp-pc.csv",
@@ -27,8 +19,6 @@
         "Missing Founder response": 0,
         "Ineligible founder": 0,
         "PtP missingness criterion": 64,
-        "Total withdrawn criterion flags": 64,
-        "Failed AC checks (total flags)": 0,
         "Participants with any AC failure": 0,
         "Participants flagged for removal": 64,
         "Participants retained": 77
@@ -41,15 +31,9 @@
         "Missing Founder response": 0,
         "Ineligible founder": 0,
         "PtP missingness criterion": 0,
-        "Total withdrawn criterion flags": 0,
-        "Failed AC checks (total flags)": 0,
         "Participants with any AC failure": 0,
         "Participants flagged for removal": 0,
-        "Participants retained": 75,
-        "AC 1 answer counts": "{('Strongly disagree', '1'): 75}",
-        "AC 1 minority answers": "[]",
-        "AC 2 answer counts": "{('Always or nearly always', '7'): 75}",
-        "AC 2 minority answers": "[]"
+        "Participants retained": 75
     },
     {
         "Dataset": "45849-s2-sf.csv",
@@ -59,8 +43,6 @@
         "Missing Founder response": 263,
         "Ineligible founder": 16,
         "PtP missingness criterion": 355,
-        "Total withdrawn criterion flags": 618,
-        "Failed AC checks (total flags)": 0,
         "Participants with any AC failure": 0,
         "Participants flagged for removal": 355,
         "Participants retained": 84
@@ -73,8 +55,6 @@
         "Missing Founder response": 0,
         "Ineligible founder": 0,
         "PtP missingness criterion": 41,
-        "Total withdrawn criterion flags": 41,
-        "Failed AC checks (total flags)": 0,
         "Participants with any AC failure": 0,
         "Participants flagged for removal": 41,
         "Participants retained": 73
@@ -87,15 +67,9 @@
         "Missing Founder response": 0,
         "Ineligible founder": 0,
         "PtP missingness criterion": 2,
-        "Total withdrawn criterion flags": 2,
-        "Failed AC checks (total flags)": 0,
         "Participants with any AC failure": 0,
         "Participants flagged for removal": 2,
-        "Participants retained": 76,
-        "AC1 answer counts": "{('Rarely', '2.0'): 76}",
-        "AC1 minority answers": "[]",
-        "AC2 answer counts": "{('Strongly agree', '5.0'): 76}",
-        "AC2 minority answers": "[]"
+        "Participants retained": 76
     },
     {
         "Dataset": "45849-s3-sf.csv",
@@ -105,8 +79,6 @@
         "Missing Founder response": 438,
         "Ineligible founder": 27,
         "PtP missingness criterion": 579,
-        "Total withdrawn criterion flags": 1017,
-        "Failed AC checks (total flags)": 0,
         "Participants with any AC failure": 0,
         "Participants flagged for removal": 579,
         "Participants retained": 134
