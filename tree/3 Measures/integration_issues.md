@@ -1,0 +1,3 @@
+The Integration scale used in study 1 has some issues:
+- The first two items are correct but...
+- The third item is missing.
