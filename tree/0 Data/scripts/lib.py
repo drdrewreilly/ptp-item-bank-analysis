@@ -4,9 +4,8 @@ import json
 
 
 # Create file paths
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR = Path(__file__).resolve().parent.parent / "input"
 OUTPUT_DIR = Path(__file__).resolve().parent.parent / "output"
-COMBINED_DIR = OUTPUT_DIR / "combined"
 
 # Combine value and label files into a single file for each study/population
 
